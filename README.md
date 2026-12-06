@@ -1,30 +1,35 @@
 <h1 align="center">Hi 👋, I'm Hyunsuk</h1>
-<h3 align="center">A passionate mechatronics engineer who want to make a better world.</h3>
+<h3 align="center">Vehicle engineer in Michigan. I write about automotive and AI tech on <a href="https://x.com/Hyunsuk">X @Hyunsuk</a>.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hyun5&label=Profile%20views&color=0e75b6&style=flat" alt="hyun5" /> </p>
 
-<p align="left"> <a href="https://twitter.com/hyunseokoh" target="blank"><img src="https://img.shields.io/twitter/follow/hyunseokoh?logo=twitter&style=for-the-badge" alt="hyunseokoh" /></a> </p>
+<p align="left">
+  <a href="https://x.com/Hyunsuk" target="blank"><img src="https://img.shields.io/twitter/follow/Hyunsuk?logo=x&style=for-the-badge" alt="Hyunsuk" /></a>
+</p>
 
-- 🔭 I’m currently working on **Unity Game**
+- 🚘 Vehicle / mechatronics engineer — ask me about **ECU (engine control unit)** and **OBD (on-board diagnostics)**
+- 🚗 Interested in collaborating on **autonomous vehicles**
+- ✍️ Automotive and AI tech notes on [X @Hyunsuk](https://x.com/Hyunsuk)
+- 📝 I also write at [oakhills.tistory.com](https://oakhills.tistory.com/)
+- 📫 **hsoh70@gmail.com**, oh_hyunseok@hotmail.com
+- 📄 [Résumé](https://www.resume.lol/editor/47de02ad-146f-420a-a406-bae83c914b2c)
 
-- 🌱 I’m currently learning **Python Flask**
+## Featured project
 
-- 👯 I’m looking to collaborate on **Autonomous Vehicle**
+### [Nine Lives](https://github.com/Hyun5/nine-lives)
 
-- 📝 I regularly write articles on [https://oakhills.tistory.com/](https://oakhills.tistory.com/)
+Nine cozy study rooms in nine cities, each with a live local clock.
 
-- 💬 Ask me about **ECU(Engine control unit), OBD(On-Board Diagnosis)**
+[Live demo](https://nine-lives-394.netlify.app) · [Repository](https://github.com/Hyun5/nine-lives)
 
-- 📫 How to reach me **oh_hyunseok@hotmail.com, hsoh70@gmail.com**
-
-- 📄 Know about my experiences [https://www.resume.lol/editor/47de02ad-146f-420a-a406-bae83c914b2c](https://www.resume.lol/editor/47de02ad-146f-420a-a406-bae83c914b2c)
+<a href="https://nine-lives-394.netlify.app"><img src="https://raw.githubusercontent.com/Hyun5/nine-lives/main/docs/screenshots/desktop-1280x800.png" alt="Nine Lives — nine study rooms with live city clocks" width="800"></a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://codepen.io/alexoh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="alexoh" height="30" width="40" /></a>
-<a href="https://twitter.com/hyunseokoh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hyunseokoh" height="30" width="40" /></a>
+<a href="https://x.com/Hyunsuk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Hyunsuk" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/hyunsuko" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hyunsuko" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/hsoh70" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="hsoh70" height="30" width="40" /></a>
+<a href="https://www.youtube.com/@SuperAlex5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="SuperAlex5" height="30" width="40" /></a>
+<a href="https://codepen.io/alexoh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="alexoh" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
