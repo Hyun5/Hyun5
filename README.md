@@ -20,9 +20,9 @@
 
 Nine cozy study rooms in nine cities, each with a live local clock. Built with Grok.
 
-[Live demo](https://nine-lives-club.netlify.app) · [Repository](https://github.com/Hyun5/nine-lives)
+[Live demo](https://nine-lives-394.netlify.app) · [Repository](https://github.com/Hyun5/nine-lives)
 
-<a href="https://nine-lives-club.netlify.app"><img src="https://raw.githubusercontent.com/Hyun5/nine-lives/main/docs/screenshots/desktop-1280x800.png" alt="Nine Lives — nine study rooms with live city clocks" width="800"></a>
+<a href="https://nine-lives-394.netlify.app"><img src="https://raw.githubusercontent.com/Hyun5/nine-lives/main/docs/screenshots/desktop-1280x800.png" alt="Nine Lives — nine study rooms with live city clocks" width="800"></a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
