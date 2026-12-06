@@ -18,7 +18,7 @@
 
 ### [Nine Lives](https://github.com/Hyun5/nine-lives)
 
-Nine cozy study rooms in nine cities, each with a live local clock.
+Nine cozy study rooms in nine cities, each with a live local clock. Built with Grok.
 
 [Live demo](https://nine-lives-394.netlify.app) · [Repository](https://github.com/Hyun5/nine-lives)
 
